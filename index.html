@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="icon" href="images/spotifyicon.ico" type="image/x-icon">
+    <style>
+        @import url(css/style.css);
+        @import url(css/utility.css);
+    </style>
+</head>
+
+<body>
+    <div class="container flex">
+        <div class="left rounded ">
+            
+            <div class="home bg-dark rounded m-1 p-1">
+                <div class="logo">
+                    <div class="logo-img">
+                        <img src="images/logo.svg" alt="logo">
+                        <span>Spotify</span>
+                    </div>
+                    
+                    <div class="close">
+                        <img width="30" src="images/close.svg" alt="">
+                    </div>
+                </div>
+                <ul>
+                    <li><img src="images/home.svg" alt="home">Home</li>
+                    <li><img src="images/search.svg" alt="search">Search</li>
+
+                </ul>
+            </div>
+            <div class="library bg-dark rounded m-1 p-1">
+                <div class="heading">
+                    <img src="images/lib.svg" alt="lib">
+                    <div class="text">
+                        <pre>Your Library</pre>
+                    </div>
+
+                </div>
+                <div class="songslist">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="footer">
+
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/"> <span>Legal</span></a>
+                       
+                    </div>
+
+                    <div>
+                        <a href="https://www.spotify.com/in-en/safetyandprivacy/">
+                            <span>Safety & Privacy Center</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/">
+                            <span>Privacy Policy</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/cookies-policy/">
+                            <span>Cookies</span>
+                        </a> 
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3">
+                            <span>About Ads</span>
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.spotify.com/in-en/accessibility/">
+                            <span>Accessibility</span>
+                        </a>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="right rounded bg-dark">
+            <div class="header">
+                <!-- <div class="nav">
+
+                    <img src="left.svg" width="15px">
+                    <img src="right.svg" width="15px">
+
+                </div> -->
+                <div class="nav">
+                    <div class="hamburgerContainer">
+
+                        <img width="40" class="invert hamburger" src="images/hamburger.svg" alt="">
+                        <img src="images/left.svg" width="15px">
+                        <img src="images/right.svg" width="15px">
+                        <!-- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M15 6L9.70711 11.2929C9.37377 11.6262 9.20711 11.7929 9.20711 12C9.20711 12.2071 9.37377 12.3738 9.70711 12.7071L15 18"
+                                stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M9 18L14.2929 12.7071C14.6262 12.3738 14.7929 12.2071 14.7929 12C14.7929 11.7929 14.6262 11.6262 14.2929 11.2929L9 6"
+                                stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg> -->
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="signup bg-dark">Sign Up</button>
+                    <button class="login ">Log In</button>
+
+                </div>
+            </div>
+            <div class="spotifyPlaylists">
+                <h1>Spotify Playlists</h1>
+                <div class="cardContainer">
+                   
+                </div>
+                <div class="playbar">
+                    <div class="seekbar">
+                        <div class="circle">
+
+                        </div>
+                    </div>
+                    <div class="abovebar">
+                        <div class="songinfo">
+
+                        </div>
+                        <!-- <div class="songbuttons">
+                            <img width="35" id="previous" src="img/prevsong.svg" alt="">
+                            <img width="35" id="play" src="img/play.svg" alt="">
+                            <img width="35" id="next" src="img/nextsong.svg" alt="">
+                        </div> -->
+                        <div class="songbuttons">
+                            <img id="previous" src="images/playprev.svg">
+                            <span>
+                                <img id="play" src="images/play.svg" alt="">
+                            </span>
+                            <img id="next" src="images/playnext.svg">
+                        </div>
+                        <div class="timevol">
+                            <div class="songtime">
+
+                            </div>
+                            <div class="volume">
+                                <img width="25" src="images/volume.svg" alt="">
+                                <div class="range">
+                                    <input type="range" name="volume" id="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
